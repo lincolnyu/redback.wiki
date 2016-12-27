@@ -1,0 +1,1 @@
+Redback is a simple web crawler library targeting Windows RT / Windows Phone platform. It is named after an infamously dangerous Australian spider species.
